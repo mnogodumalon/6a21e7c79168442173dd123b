@@ -18,7 +18,7 @@ import {
   IconAlertCircle, IconTool, IconRefresh, IconCheck,
   IconPlus, IconPencil, IconTrash, IconCalendar, IconClock,
   IconUsers, IconBuilding, IconChevronLeft, IconChevronRight,
-  IconUser, IconX,
+  IconUser, IconX, IconBriefcase, IconRun,
 } from '@tabler/icons-react';
 import { format, parseISO, startOfWeek, addDays, addWeeks, subWeeks, isSameDay, isToday } from 'date-fns';
 import { de } from 'date-fns/locale';
@@ -181,6 +181,30 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* Intent-Navigation */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a href="#/intents/b2b-onboarding" className="flex items-center gap-4 bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+          <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+            <IconBriefcase size={20} className="text-primary" stroke={1.5} />
+          </div>
+          <div className="min-w-0 flex-1">
+            <p className="font-semibold text-foreground text-sm truncate">B2B-Onboarding</p>
+            <p className="text-xs text-muted-foreground truncate">Anfrage annehmen · Unternehmen anlegen · Termin einplanen</p>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" />
+        </a>
+        <a href="#/intents/termindurchfuehrung" className="flex items-center gap-4 bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+          <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+            <IconRun size={20} className="text-primary" stroke={1.5} />
+          </div>
+          <div className="min-w-0 flex-1">
+            <p className="font-semibold text-foreground text-sm truncate">Termindurchführung</p>
+            <p className="text-xs text-muted-foreground truncate">Mitarbeiter erfassen · Zeitslots verwalten · Termin abschließen</p>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" />
+        </a>
+      </div>
+
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>

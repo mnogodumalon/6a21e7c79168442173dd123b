@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import UnternehmensStammdatenPage from '@/pages/UnternehmensStammdatenPage';
 import B2bAnfragePage from '@/pages/B2bAnfragePage';
@@ -19,6 +18,8 @@ import PublicFormMitarbeiterBuchung from '@/pages/public/PublicForm_MitarbeiterB
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const B2bOnboardingPage = lazy(() => import('@/pages/intents/B2bOnboardingPage'));
+const TermindurchfuehrungPage = lazy(() => import('@/pages/intents/TermindurchfuehrungPage'));
 // </custom:imports>
 
 export default function App() {
@@ -35,13 +36,15 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="unternehmens-stammdaten" element={<UnternehmensStammdatenPage />} />
                 <Route path="b2b-anfrage" element={<B2bAnfragePage />} />
                 <Route path="massage-termine" element={<MassageTerminePage />} />
                 <Route path="mitarbeiter-buchung" element={<MitarbeiterBuchungPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/b2b-onboarding" element={<Suspense fallback={null}><B2bOnboardingPage /></Suspense>} />
+                <Route path="intents/termindurchfuehrung" element={<Suspense fallback={null}><TermindurchfuehrungPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>

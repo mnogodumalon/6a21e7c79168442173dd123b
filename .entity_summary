@@ -1,0 +1,6 @@
+- Unternehmens-Stammdaten (unternehmens_stammdaten): firmenname[string/text], ansprechpartner_vorname[string/text], ansprechpartner_nachname[string/text], email[string/email], telefon[string/tel], strasse[string/text], hausnummer[string/text], plz[string/text], stadt[string/text], abrechnungsmodell[lookup/radio]
+- B2B-Anfrage (b2b_anfrage): ruhiger_raum[bool], parkplatz_vorhanden[bool], abrechnungsart[lookup/radio], anmerkungen[string/textarea], firmenname[string/text], ansprechpartner_vorname[string/text], ansprechpartner_nachname[string/text], email[string/email], telefon[string/tel], strasse[string/text], hausnummer[string/text], plz[string/text], stadt[string/text], wunschdatum[date/date], mitarbeiterzahl[number], massage_dauer[lookup/radio]
+- Massage-Termine (massage_termine): datum_startzeit[date/datetimeminute], endzeit[string/text], slot_dauer[number], interne_notizen[string/textarea], unternehmen[applookup/select]
+  → unternehmen links to app_id 6a21e7a2aada58753a2f489c
+- Mitarbeiter-Buchung (mitarbeiter_buchung): event[applookup/select], mitarbeiter_vorname[string/text], mitarbeiter_nachname[string/text], abteilung[string/text], zeitslot[string/text], haftungsausschluss[bool]
+  → event links to app_id 6a21e7ab62b2a033241a98e5

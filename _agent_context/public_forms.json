@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "unternehmens_stammdaten",
+      "app_id": "6a21e7a2aada58753a2f489c",
+      "path": "/rest/apps/6a21e7a2aada58753a2f489c/records",
+      "allowed_fields": [
+        "firmenname",
+        "ansprechpartner_vorname",
+        "ansprechpartner_nachname",
+        "email",
+        "telefon",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "stadt",
+        "abrechnungsmodell"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Unternehmens-Stammdaten — Formular"
+    },
+    {
+      "entity": "b2b_anfrage",
+      "app_id": "6a21e7aaaf90ef0c932dd877",
+      "path": "/rest/apps/6a21e7aaaf90ef0c932dd877/records",
+      "allowed_fields": [
+        "ruhiger_raum",
+        "parkplatz_vorhanden",
+        "abrechnungsart",
+        "anmerkungen",
+        "firmenname",
+        "ansprechpartner_vorname",
+        "ansprechpartner_nachname",
+        "email",
+        "telefon",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "stadt",
+        "wunschdatum",
+        "mitarbeiterzahl",
+        "massage_dauer"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "B2B-Anfrage — Formular"
+    },
+    {
+      "entity": "massage_termine",
+      "app_id": "6a21e7ab62b2a033241a98e5",
+      "path": "/rest/apps/6a21e7ab62b2a033241a98e5/records",
+      "allowed_fields": [
+        "datum_startzeit",
+        "endzeit",
+        "slot_dauer",
+        "interne_notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Massage-Termine — Formular"
+    },
+    {
+      "entity": "mitarbeiter_buchung",
+      "app_id": "6a21e7ac07b8b4064ff0aaee",
+      "path": "/rest/apps/6a21e7ac07b8b4064ff0aaee/records",
+      "allowed_fields": [
+        "mitarbeiter_vorname",
+        "mitarbeiter_nachname",
+        "abteilung",
+        "zeitslot",
+        "haftungsausschluss"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Mitarbeiter-Buchung — Formular"
+    }
+  ]
+}

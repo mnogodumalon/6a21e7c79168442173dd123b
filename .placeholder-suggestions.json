@@ -1,0 +1,47 @@
+{
+  "UnternehmensStammdatenDialog.tsx": {
+    "firmenname": "z. B. Wellness GmbH",
+    "ansprechpartner_vorname": "z. B. Lisa",
+    "ansprechpartner_nachname": "z. B. Müller",
+    "email": "kontakt@beispiel.de",
+    "telefon": "+49 123 456789",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42",
+    "plz": "z. B. 10115",
+    "stadt": "z. B. Berlin",
+    "abrechnungsmodell": "Wähle ein Modell"
+  },
+  "B2bAnfrageDialog.tsx": {
+    "ruhiger_raum": "Ist ein ruhiger Raum verfügbar?",
+    "parkplatz_vorhanden": "Ist ein Parkplatz vorhanden?",
+    "abrechnungsart": "Wähle ein Modell",
+    "anmerkungen": "Besondere Wünsche, Anforderungen, Beschreibung der Räumlichkeiten...",
+    "firmenname": "z. B. Tech Solutions AG",
+    "ansprechpartner_vorname": "z. B. Max",
+    "ansprechpartner_nachname": "z. B. Schmidt",
+    "email": "anfrage@beispiel.de",
+    "telefon": "+49 123 456789",
+    "strasse": "z. B. Industriestraße",
+    "hausnummer": "z. B. 15a",
+    "plz": "z. B. 80331",
+    "stadt": "z. B. München",
+    "wunschdatum": "Gewünschtes Datum der Massagen",
+    "mitarbeiterzahl": "z. B. 25",
+    "massage_dauer": "Wie lange soll jede Massage dauern?"
+  },
+  "MassageTermineDialog.tsx": {
+    "datum_startzeit": "Wann sollen die Massagen stattfinden?",
+    "endzeit": "z. B. 14:30",
+    "slot_dauer": "z. B. 30",
+    "unternehmen": "Welches Unternehmen bucht?",
+    "interne_notizen": "Notizen zum Event, besondere Arrangements..."
+  },
+  "MitarbeiterBuchungDialog.tsx": {
+    "event": "Welcher Massage-Termin?",
+    "mitarbeiter_vorname": "z. B. Anna",
+    "mitarbeiter_nachname": "z. B. Weber",
+    "abteilung": "z. B. Marketing",
+    "zeitslot": "z. B. 13:00 - 13:30",
+    "haftungsausschluss": "Ich bestätige die Bedingungen"
+  }
+}

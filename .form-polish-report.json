@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Unternehmens-Stammdaten": {
+      "placeholders_set": 9,
+      "defaults_keys": ["abrechnungsmodell"],
+      "computed_keys": [],
+      "reason": "Reine Geschäftsstammdaten (Firma, Ansprechpartner, Adresse). Keine Datumsbereiche, keine Preisfelder, keine Berechnung sinnvoll. Abrechnungsmodell mit Default auf 'Firma voll'."
+    },
+    "B2B-Anfrage": {
+      "placeholders_set": 19,
+      "defaults_keys": ["wunschdatum", "mitarbeiterzahl", "ruhiger_raum", "parkplatz_vorhanden", "abrechnungsart"],
+      "computed_keys": [],
+      "reason": "Kundenanfrage-Erfassung mit Firmendaten und Infrastruktur-Checks. Wunschdatum defaultet auf heute, Mitarbeiterzahl auf 1, Räume und Abrechnungsart sind bool/Lookup ohne Preis-Bezug. Keine Berechnung nötig."
+    },
+    "Massage-Termine": {
+      "placeholders_set": 5,
+      "defaults_keys": ["datum_startzeit"],
+      "computed_keys": [],
+      "reason": "Event-Registry ohne Preise oder Berechnung. Startzeit defaultet auf heute mit Uhrzeit (datetimeminute), Slot-Dauer in Minuten ist reine Angabe, nicht berechenbar. Endzeit ist Freitext."
+    },
+    "Mitarbeiter-Buchung": {
+      "placeholders_set": 6,
+      "defaults_keys": ["haftungsausschluss"],
+      "computed_keys": [],
+      "reason": "Buchungsregistrierung ohne Preislogik. Haftungsausschluss defaultet auf unchecked, Mitarbeiter-Daten sind Text, Zeitslot ist Freitext-Wunsch, Event ist applookup ohne Preis-Target. Keine berechneten Felder."
+    }
+  }
+}
